@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:20:38+00:00",
+  "generatedAt": "2026-12-04T04:45:17+00:00",
   "blocked": [
     "www.junggu.seoul.kr-content.do",
     "www.nowonlib.kr-NowonNews",
@@ -48,13 +48,12 @@
     "www.ydplib.or.kr-sylib",
     "www.ydplib.or.kr-wjlib",
     "www.ydplib.or.kr-yulib",
-    "강남 역삼도서관",
-    "강남구립도서관-cdlib",
-    "강남구립도서관-happylib2",
-    "강남구립도서관-sklib",
-    "강남구립도서관-sklib2",
+    "강남구립도서관-cdlib2",
+    "강남구립도서관-dchlib",
+    "강남구립도서관-yslib",
     "강북문화(brms)-apply",
     "강북문화(brms)-posting",
-    "강북문화(brms/추정)"
+    "강북문화(brms/추정)",
+    "서울교육청도서관-grlib"
   ]
 }
