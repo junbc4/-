@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:13:29+00:00",
-  "count": 250,
+  "generatedAt": "2026-12-15T23:25:51+00:00",
+  "count": 233,
   "errors": [],
   "postings": [
     {
@@ -204,6 +204,36 @@
       "link": "https://library.gangnam.go.kr/nmmlib/menu/13468/bbs/20794/bbsPostList.do"
     },
     {
+      "source": "강남구립도서관-dchlib",
+      "sourceUrl": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do",
+      "title": "[채용공고] 강남구립 대치도서관 시간제 근로자 채용 공고 (~12/18)",
+      "category": "채용",
+      "posted": "2026-12-07",
+      "deadline": "2026-12-18",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do"
+    },
+    {
+      "source": "강남구립도서관-dchlib",
+      "sourceUrl": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do",
+      "title": "[채용공고] 강남구립 대치도서관 계약직 사서 채용 공고 (~6/23)",
+      "category": "채용",
+      "posted": "2026-06-14",
+      "deadline": "2027-06-23",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do"
+    },
+    {
+      "source": "강남구립도서관-dchlib",
+      "sourceUrl": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do",
+      "title": "[채용공고] 강남구립 대치도서관 개관연장 사서 채용 공고 (~7/27)",
+      "category": "채용",
+      "posted": "2025-07-21",
+      "deadline": "2027-07-27",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/dchlib/menu/12443/bbs/20293/bbsPostList.do"
+    },
+    {
       "source": "강남구립도서관-mglib",
       "sourceUrl": "https://library.gangnam.go.kr/mglib/menu/12444/bbs/20294/bbsPostList.do",
       "title": "[채용공고] 강남구립못골도서관 개관연장 사서 채용 공고 (-12/20)",
@@ -244,42 +274,12 @@
       "link": "https://library.gangnam.go.kr/mglib/menu/12444/bbs/20294/bbsPostList.do"
     },
     {
-      "source": "강남구립도서관-hchildlib",
-      "sourceUrl": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do",
-      "title": "[채용공고] 강남구립못골한옥어린이도서관 계약직 사서 채용 공고(~12/19)",
-      "category": "채용",
-      "posted": "2025-12-10",
-      "deadline": "2026-12-19",
-      "deadlineEstimated": true,
-      "link": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do"
-    },
-    {
-      "source": "강남구립도서관-hchildlib",
-      "sourceUrl": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do",
-      "title": "[채용공고] 강남구립못골한옥어린이도서관 주말 초단시간 근로자 채용 공고(~5/21)",
-      "category": "채용",
-      "posted": "2025-05-15",
-      "deadline": "2027-05-21",
-      "deadlineEstimated": true,
-      "link": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do"
-    },
-    {
-      "source": "강남구립도서관-hchildlib",
-      "sourceUrl": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do",
-      "title": "[채용공고] 강남구립못골한옥어린이도서관 주말 초단시간 근로자 채용 공고(~4/26)",
-      "category": "채용",
-      "posted": "2025-04-23",
-      "deadline": "2027-04-26",
-      "deadlineEstimated": true,
-      "link": "https://library.gangnam.go.kr/hchildlib/menu/12445/bbs/20295/bbsPostList.do"
-    },
-    {
       "source": "강남구립도서관-sslib",
       "sourceUrl": "https://library.gangnam.go.kr/sslib/menu/12446/bbs/20296/bbsPostList.do",
       "title": "강남구립삼성도서관 시간제 근로자 채용 공고(~12/14)",
       "category": "채용",
       "posted": "2025-12-01",
-      "deadline": "2026-12-14",
+      "deadline": "2027-12-14",
       "deadlineEstimated": true,
       "link": "https://library.gangnam.go.kr/sslib/menu/12446/bbs/20296/bbsPostList.do"
     },
@@ -412,6 +412,36 @@
       "deadline": null,
       "deadlineEstimated": false,
       "link": "https://library.gangnam.go.kr/cdlib/menu/12454/bbs/20304/bbsPostList.do"
+    },
+    {
+      "source": "강남구립도서관-happylib",
+      "sourceUrl": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do",
+      "title": "[채용공고] 강남구립도서관 상호대차 계약직 채용 공고(~10/23)",
+      "category": "채용",
+      "posted": "2026-10-15",
+      "deadline": "2027-10-23",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do"
+    },
+    {
+      "source": "강남구립도서관-happylib",
+      "sourceUrl": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do",
+      "title": "[채용공고] 강남구립도서관 상호대차 계약직 채용 공고(~2/6)",
+      "category": "채용",
+      "posted": "2026-01-28",
+      "deadline": "2027-02-06",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do"
+    },
+    {
+      "source": "강남구립도서관-happylib",
+      "sourceUrl": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do",
+      "title": "[채용공고] 강남구립 행복한도서관 개관연장사서 채용 공고(~1/9)",
+      "category": "채용",
+      "posted": "2025-12-31",
+      "deadline": "2027-01-09",
+      "deadlineEstimated": true,
+      "link": "https://library.gangnam.go.kr/happylib/menu/12455/bbs/20305/bbsPostList.do"
     },
     {
       "source": "강남구립도서관-jdwlib",
@@ -1734,16 +1764,6 @@
       "link": "https://gfac.or.kr/site/main/recruit/321/view"
     },
     {
-      "source": "구로구청(채용정보)",
-      "sourceUrl": "https://www.guro.go.kr/www/selectBbsNttList.do?bbsNo=664&key=1792",
-      "title": "구로문화누리도서관 시간선택제임기제공무원(마급, 사서직) 경력경쟁임용시험 시행계획 공고",
-      "category": "채용",
-      "posted": "2026-12-11",
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=664&nttNo=242852&&pageUnit=10&key=1792&pageIndex=1"
-    },
-    {
       "source": "서울교육청도서관-gnlib",
       "sourceUrl": "https://gnlib.sen.go.kr/gnlib/board/index.do?menu_idx=25&manage_idx=27",
       "title": "2027년 강남도서관 열람실 운영지원 인력 채용 공고",
@@ -1842,16 +1862,6 @@
       "deadline": null,
       "deadlineEstimated": false,
       "link": "https://www.nowonarts.kr/channels/job/posts/6531"
-    },
-    {
-      "source": "노원문화재단(채용)",
-      "sourceUrl": "https://www.nowonarts.kr/channels/job/posts",
-      "title": "2026년 12차 노원문화재단 도서관기획실 채용 공고[대체계약직-사서]",
-      "category": "채용",
-      "posted": "2026-10-29",
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.nowonarts.kr/channels/job/posts/6494"
     },
     {
       "source": "서울교육청도서관-gdlib",
@@ -1994,16 +2004,6 @@
       "link": "https://www.eplib.or.kr/intro/menu/10041/bbs/20002/bbsPostList.do"
     },
     {
-      "source": "은평구공공도서관",
-      "sourceUrl": "https://www.eplib.or.kr/intro/menu/10041/bbs/20002/bbsPostList.do",
-      "title": "「내를 건너서 숲으로 도서관」 (정규직)사서 공개 채용 공고(~11.13)",
-      "category": "채용",
-      "posted": "2026-10-29",
-      "deadline": "2027-11-13",
-      "deadlineEstimated": true,
-      "link": "https://www.eplib.or.kr/intro/menu/10041/bbs/20002/bbsPostList.do"
-    },
-    {
       "source": "www.eplib.or.kr-enlib",
       "sourceUrl": "https://www.eplib.or.kr/enlib/menu/10851/bbs/20002/bbsPostList.do",
       "title": "사서(기간제) 채용 공고(10.13~10.23)",
@@ -2022,16 +2022,6 @@
       "deadline": "2027-09-11",
       "deadlineEstimated": true,
       "link": "https://www.eplib.or.kr/enlib/menu/10851/bbs/20002/bbsPostList.do"
-    },
-    {
-      "source": "마포구립도서관-sglib",
-      "sourceUrl": "https://mplib.mapo.go.kr/sglib/MENU1211/BBS2001/bbsArticleList.do",
-      "title": "2027년도 마포구립서강도서관 「공공도서관 개관시간 연장사업」 인력 채용(~12/16(수))",
-      "category": "채용",
-      "posted": "2026-12-03",
-      "deadline": "2026-12-16",
-      "deadlineEstimated": true,
-      "link": "https://mplib.mapo.go.kr/sglib/MENU1211/BBS2001/bbsArticleList.do"
     },
     {
       "source": "중구청",
@@ -2246,6 +2236,16 @@
     {
       "source": "서울교육포털(사서검색)",
       "sourceUrl": "https://work.sen.go.kr/work/main/BD_selectMainSrch.do?q_searchWord=%EC%82%AC%EC%84%9C",
+      "title": "경희여자중학교 교육공무직원 기간제 사서 채용 공고",
+      "category": "채용",
+      "posted": "2026-12-15",
+      "deadline": null,
+      "deadlineEstimated": false,
+      "link": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=116442"
+    },
+    {
+      "source": "서울교육포털(사서검색)",
+      "sourceUrl": "https://work.sen.go.kr/work/main/BD_selectMainSrch.do?q_searchWord=%EC%82%AC%EC%84%9C",
       "title": "2027학년도 한양과학기술고등학교 기간제교원 채용 공고(영어, 수학, 역사, 사서 , 기계, 자동차)",
       "category": "채용",
       "posted": "2026-12-14",
@@ -2282,176 +2282,6 @@
       "deadline": null,
       "deadlineEstimated": false,
       "link": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=116137"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "강서구립가양도서관 옹기종기작은도서관 전담사서 채용 공고",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490238?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=1&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "[홈페이지지원] 2026-10차 서초문화재단 직원 채용(개관시간연장사서, 9명)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517086?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=2&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "우전미디어 사서 채용 (비도서 마크 입력. 사무업무)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425473?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=3&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "경성대학교 계약직 신규채용(학술정보운영팀 사서)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522510?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=5&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "[한국점자도서관] 사서 채용 공고",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498577?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=8&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "예원예술대학교 (양주,임실) 계약직 직원 채용(사서,교무)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477894?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=9&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "[POLY 직영] 위례 폴리어학원 도서관 사서 채용 (아르바이트)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50536669?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=10&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "강서구립꿈꾸는어린이도서관 개관시간연장지원사업 사서 채용 공고",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471020?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=13&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "서울시 어울림플라자 서비스지원국 도서관 채용",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481952?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=14&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "차의과학대학교 도서관 직원 모집 공고 (12.18.(금)까지)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525328?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=17&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "구립 은뜨락도서관 직원 채용 공고",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50500980?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=18&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "한국외국인학교 서울캠퍼스 사서 채용 (육아휴직 대체)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436593?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=19&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EC%82%AC%EC%84%9C&tabType=recruit",
-      "title": "강서구립가양도서관 상호대차 직원 채용 공고",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490245?Oem_Code=C1&logpath=1&stext=%EC%82%AC%EC%84%9C&listno=20&sc=630&traceId=5126ea4572325b9ef0613b3e3f0fc90b"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search2",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EB%8F%84%EC%84%9C%EA%B4%80&tabType=recruit",
-      "title": "[서울] 강서구립등빛도서관 기간제 직원 채용(12. 16.(수) 10시)",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485127?Oem_Code=C1&logpath=1&stext=%EB%8F%84%EC%84%9C%EA%B4%80&listno=1&sc=630&traceId=cd0d75275de0683d2117df1b74da56fa"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search2",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EB%8F%84%EC%84%9C%EA%B4%80&tabType=recruit",
-      "title": "센클영어도서관 갈매학원 아르바이트 선생님 채용",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50476354?Oem_Code=C1&logpath=1&stext=%EB%8F%84%EC%84%9C%EA%B4%80&listno=6&sc=630&traceId=cd0d75275de0683d2117df1b74da56fa"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search2",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EB%8F%84%EC%84%9C%EA%B4%80&tabType=recruit",
-      "title": "센클 영어 학원 (영어도서관) 상도점 리딩 교사 파트타임 채용",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50449181?Oem_Code=C1&logpath=1&stext=%EB%8F%84%EC%84%9C%EA%B4%80&listno=8&sc=630&traceId=cd0d75275de0683d2117df1b74da56fa"
-    },
-    {
-      "source": "www.jobkorea.co.kr-Search2",
-      "sourceUrl": "https://www.jobkorea.co.kr/Search/?stext=%EB%8F%84%EC%84%9C%EA%B4%80&tabType=recruit",
-      "title": "어린이 영어도서관 관리 직원 모집",
-      "category": "채용",
-      "posted": null,
-      "deadline": null,
-      "deadlineEstimated": false,
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444673?Oem_Code=C1&logpath=1&stext=%EB%8F%84%EC%84%9C%EA%B4%80&listno=15&sc=630&traceId=cd0d75275de0683d2117df1b74da56fa"
     },
     {
       "source": "구로구립도서관-lib",

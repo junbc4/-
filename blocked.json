@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-14T19:13:29+00:00",
+  "generatedAt": "2026-12-15T23:25:51+00:00",
   "blocked": [
+    "www.jobkorea.co.kr-Search",
+    "www.jobkorea.co.kr-Search2",
     "www.junggu.seoul.kr-content.do",
     "www.l4d.or.kr-dsn",
     "www.nowonlib.kr-NowonNews",
@@ -50,11 +52,9 @@
     "www.ydplib.or.kr-wjlib",
     "www.ydplib.or.kr-yulib",
     "강남 역삼도서관",
-    "강남구립도서관-dchlib",
-    "강남구립도서관-dogoklib2",
-    "강남구립도서관-happylib",
-    "강남구립도서관-segokmarulib2",
-    "강남구립도서관-sklib2",
+    "강남구립도서관-hchildlib",
+    "강남구립도서관-jgwlib2",
+    "강남구립도서관-ys2lib2",
     "강서구립도서관-NoticeInfo",
     "양천구립도서관(yslibrary)"
   ]
